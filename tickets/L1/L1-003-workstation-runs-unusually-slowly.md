@@ -201,7 +201,7 @@ In a production environment, further investigation could include testing under t
 
 ## Supporting Material
 
-**YouTube Walkthrough:** Pending publication.
+**YouTube Walkthrough:** [L1-003 | Windows Performance Troubleshooting & Resource Diagnostics](https://www.youtube.com/watch?v=5Zi1BGcrifk)
 
 ---
 
