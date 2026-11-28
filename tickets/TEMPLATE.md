@@ -2,6 +2,10 @@
 
 <!-- Replace the title above with a brief description of the issue, for example: "User cannot resolve internal hostnames after VPN connection". Delete these comments as you complete each section. -->
 
+## User-Reported Issue
+
+<!-- Describe the issue as reported by the user, using clear and neutral language. Distinguish the user's report from symptoms independently observed during troubleshooting. -->
+
 | Field | Details |
 |---|---|
 | **Ticket ID** | L1-XXX / L2-XXX / L3-XXX |
@@ -10,7 +14,7 @@
 | **Category** | Networking, Windows, Linux, Hardware, Identity and Access, etc. |
 | **Environment Type** | Homelab / Production (Authorized) / Research (Documented) |
 | **Author** | Your GitHub username |
-| **Date Resolved** | YYYY-MM-DD |
+| **Date Closed** | YYYY-MM-DD |
 
 ## Environment
 
@@ -68,8 +72,25 @@ Paste relevant commands or output here (redact sensitive information)
 
 **Submission Checklist**
 
-- [ ] I removed passwords, keys, tokens, and other secrets.
-- [ ] I redacted or replaced real IP addresses, hostnames, usernames, and personal or employer information where necessary.
-- [ ] I verified the commands and configurations where possible.
-- [ ] I accurately represented whether this incident was reproduced, researched, or performed in an authorized production environment.
-- [ ] I wrote this myself or have the right to share it.
+## Submission Checklist
+
+- [ ] Removed passwords, keys, tokens, and other secrets.
+- [ ] Redacted or replaced real IP addresses, hostnames, usernames, and personal or employer information where necessary.
+- [ ] Verified commands and configurations where possible.
+- [ ] Accurately represented the environment and whether the work was performed in a homelab or production environment.
+- [ ] Created original documentation and used no third-party material without appropriate rights.
+- [ ] Reviewed GitHub Markdown formatting and verified links.
+- [ ] Recorded and published the YouTube walkthrough, if applicable, and added the link to this ticket.
+
+### Ticket Completion
+
+- [ ] Ticket metadata completed.
+- [ ] User-reported issue documented.
+- [ ] Problem description and symptoms documented.
+- [ ] Troubleshooting steps recorded in chronological order.
+- [ ] Commands, configurations, and observed results documented where applicable.
+- [ ] Root cause identified or explicitly documented as inconclusive.
+- [ ] Resolution or investigation outcome documented.
+- [ ] Verification performed and limitations disclosed.
+- [ ] Remaining cleanup tasks or artifacts disclosed, if applicable.
+- [ ] Unrelated accounts, systems, and configurations were not modified.
