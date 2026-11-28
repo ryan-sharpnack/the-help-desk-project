@@ -208,7 +208,7 @@ If installation had continued to fail after administrative authorization, furthe
 
 ## Supporting Material
 
-**YouTube Walkthrough:** Pending publication.
+**YouTube Walkthrough:** [L1-004 | Windows Software Installation & UAC Permissions](https://www.youtube.com/watch?v=FiVge0--3MQ)
 
 ---
 
