@@ -30,7 +30,7 @@ Through these exercises, participants will develop the ability to:
 | L1-003 | Workstation Runs Unusually Slowly | Completed |
 | L1-004 | Application Installation Fails | Completed |
 | L1-005 | Windows Update Fails | Planned |
-| L1-006 | Workstation Cannot Obtain Network Connectivity | Planned |
+| L1-006 | Workstation Cannot Obtain Network Connectivity | Completed |
 | L1-007 | Workstation Cannot Resolve a Domain Name | Planned |
 | L1-008 | User Cannot Access Shared Folder | Planned |
 | L1-009 | User Receives Access-Denied Error | Planned |
