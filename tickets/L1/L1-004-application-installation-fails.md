@@ -18,16 +18,16 @@ An investigation is required to identify the cause, determine whether user permi
 
 ## Environment
 
-**Physical Host:** Dell OptiPlex 3040
-**Physical Memory:** 16 GB RAM
-**Processor:** Intel Core i5-6500 @ 3.20 GHz
-**Hypervisor:** Proxmox VE
-**Virtual Machine:** VM 100 — WIN11-CLIENT
-**Virtual Machine Memory:** 8 GB RAM
-**Operating System:** Windows 11 Enterprise Evaluation, Version 26H2
-**Standard User Account:** labuser
-**Standard User Group Membership:** Users
-**Application:** 7-Zip 26.06 x64
+- **Physical Host:** Dell OptiPlex 3040
+- **Physical Memory:** 16 GB RAM
+- **Processor:** Intel Core i5-6500 @ 3.20 GHz
+- **Hypervisor:** Proxmox VE
+- **Virtual Machine:** VM 100 — WIN11-CLIENT
+- **Virtual Machine Memory:** 8 GB RAM
+- **Operating System:** Windows 11 Enterprise Evaluation, Version 26H2
+- **Standard User Account:** labuser
+- **Standard User Group Membership:** Users
+- **Application:** 7-Zip 26.06 x64
 
 ## Problem Description
 
