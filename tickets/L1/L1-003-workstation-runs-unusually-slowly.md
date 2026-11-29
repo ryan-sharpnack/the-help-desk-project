@@ -18,7 +18,7 @@ An investigation is required to assess system resource utilization, identify pot
 
 ## Environment
 
-- ***Physical Host:** Dell OptiPlex 3040
+- **Physical Host:** Dell OptiPlex 3040
 - **Physical Memory:** 16 GB RAM
 - **Processor:** Intel Core i5-6500 @ 3.20 GHz
 - **Hypervisor:** Proxmox VE
