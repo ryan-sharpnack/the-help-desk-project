@@ -12,11 +12,11 @@
 
 ## Environment
 
-**Virtualization Platform:** Proxmox VE
-**Virtual Machine:** VM 100 — Windows 11
-**Operating System:** Windows 11 Enterprise Evaluation, Version 26H2
-**Account Type:** Local standard user account
-**Affected Account:** labuser
+- **Virtualization Platform:** Proxmox VE
+- **Virtual Machine:** VM 100 — Windows 11
+- **Operating System:** Windows 11 Enterprise Evaluation, Version 26H2
+- **Account Type:** Local standard user account
+- **Affected Account:** labuser
 
 ## Problem Description
 
