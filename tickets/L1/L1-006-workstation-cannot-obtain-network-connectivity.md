@@ -189,7 +189,7 @@ Escalation would be appropriate if the issue extended beyond the individual virt
 
 ## Supporting Material
 
-**YouTube Walkthrough:** Pending publication.
+**YouTube Walkthrough:** [L1-006 | Windows Network Connectivity Troubleshooting](https://youtu.be/9wm4K8__ld4)
 
 ---
 
