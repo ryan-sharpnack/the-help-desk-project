@@ -259,10 +259,6 @@ The ticket was marked Resolved following restoration of the original configurati
 
 In a production environment, further investigation of an actual DNS incident could include reviewing DHCP scope options, DNS server availability, DNS forwarding configuration, firewall rules, DNS client settings, and organizational DNS architecture.
 
-## Supporting Material
-
-**YouTube Walkthrough:** Pending publication.
-
 ---
 
 **Submission Checklist**
