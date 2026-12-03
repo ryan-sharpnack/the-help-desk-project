@@ -33,7 +33,7 @@ Through these exercises, participants will develop the ability to:
 | L1-006 | Workstation Cannot Obtain Network Connectivity | Completed |
 | L1-007 | Workstation Cannot Resolve a Domain Name | Completed |
 | L1-008 | User Cannot Access Shared Folder | Planned |
-| L1-009 | User Receives Access-Denied Error | Planned |
+| L1-009 | User Receives Access-Denied Error | Completed |
 | L1-010 | Disk Space Critically Low | Planned |
 | L1-011 | Windows Application or Service Becomes Unresponsive | Planned |
 | L1-012 | User Reports Intermittent Connectivity | Planned |
