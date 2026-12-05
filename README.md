@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/help-desk-project-banner.png" alt="The Help Desk Project Banner" width="100%">
+</p>
+
 # The Help Desk Project
 
 💬 [Join the community in Discussions](https://github.com/ryan-sharpnack/the-help-desk-project/discussions)
